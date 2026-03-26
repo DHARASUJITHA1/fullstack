@@ -1,0 +1,19 @@
+.heading{
+    color:blueviolet;
+    margin:10;
+    border:5px solid green;
+    padding:10;
+    background-color: blanchedalmond;
+}
+.image{
+    height:100px;
+    width:200px;
+    
+}
+.dvine{
+    border: 5px dotted red;
+    display:flex;
+    flex-direction: column;
+    height: 110px;
+    width: 100px;
+}
